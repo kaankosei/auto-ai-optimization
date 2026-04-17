@@ -30,4 +30,4 @@ A modern, highly-optimized WordPress plugin that prepares your website for AI sc
 
 ## Author
 
-Created by Kaan KOSE (@kaanz)
+Created by Kaan KOSE (@kaankosei)
