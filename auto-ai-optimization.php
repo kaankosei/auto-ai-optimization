@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: Auto AI Optimization
- * Plugin URI:  https://github.com/kaanz/auto-ai-optimization
+ * Plugin URI:  https://github.com/kaankosei/auto-ai-optimization
  * Description: Generates a fully spec-compliant /llms.txt file and provides automatic .md markdown endpoints for all posts and pages to optimize content for AI language models.
  * Version:     1.1.0
- * Author:      Kaan KOSE (@kaanz)
- * Author URI:  https://github.com/kaanz
+ * Author:      Kaan KOSE (@kaankosei)
+ * Author URI:  https://github.com/kaankosei/auto-ai-optimization
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: auto-ai-optimization
